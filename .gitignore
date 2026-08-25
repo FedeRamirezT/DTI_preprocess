@@ -1,0 +1,7 @@
+data/
+slurm_out/
+subjects_txt_files/
+
+templates/
+
+AGENTS.md
