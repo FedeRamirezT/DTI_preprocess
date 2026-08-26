@@ -1,0 +1,5 @@
+file	modality	datatype	subject	session	task	run	suffix
+HIQ_023_0_T1.nii.gz	mri	anat	023	0	n/a	n/a	T1w
+HIQ_023_0_DWI.nii.gz	mri	dwi	023	0	n/a	n/a	dwi
+HIQ_024_0_T1.nii.gz	mri	anat	024	0	n/a	n/a	T1w
+HIQ_024_0_DWI.nii.gz	mri	dwi	024	0	n/a	n/a	dwi
